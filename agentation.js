@@ -6,15 +6,20 @@
   esm.sh at runtime. Nothing here touches the page markup.
 
   Review switch:
-    - always on by default so every preview URL works
+    - on by default on localhost and every Vercel preview URL
+    - off on the public domain; add ?annotate=on there to bring it back
+      for a review pass
     - add ?annotate=off to any page to hide the toolbar
-    - set ENABLED = false before the client-facing launch
+    - set ENABLED = false to remove it everywhere
 */
 const ENABLED = true;
+const PRODUCTION_HOSTS = ['planmycart.com', 'www.planmycart.com'];
 
 (() => {
   if (!ENABLED) return;
-  if (new URLSearchParams(location.search).get('annotate') === 'off') return;
+  const annotate = new URLSearchParams(location.search).get('annotate');
+  if (annotate === 'off') return;
+  if (PRODUCTION_HOSTS.includes(location.hostname) && annotate !== 'on') return;
   if (window.__pmcAgentation) return;
   window.__pmcAgentation = true;
 
