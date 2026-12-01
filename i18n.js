@@ -303,7 +303,8 @@
   const englishTitle = document.title;
   const metaDesc = document.querySelector('meta[name="description"]');
   const englishDesc = metaDesc ? metaDesc.getAttribute("content") : null;
-  const buttons = document.querySelectorAll(".lang");
+  const switches = document.querySelectorAll(".lang");
+  const buttons = document.querySelectorAll("[data-set-lang]");
   const menuToggle = document.querySelector(".nav__toggle");
 
   const hindiFor = (text) => {
@@ -318,10 +319,11 @@
 
   const paintButtons = () => {
     const hindi = root.lang === "hi";
+    switches.forEach((group) => group.setAttribute("aria-label", hindi ? "भाषा" : "Language"));
     buttons.forEach((btn) => {
-      btn.textContent = hindi ? "English" : "हिंदी";
-      btn.setAttribute("aria-label", hindi ? "Switch to English" : "Switch to Hindi");
-      btn.setAttribute("lang", hindi ? "en" : "hi");
+      const on = btn.dataset.setLang === root.lang;
+      btn.classList.toggle("is-on", on);
+      btn.setAttribute("aria-pressed", String(on));
     });
   };
 
@@ -354,7 +356,8 @@
 
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const next = root.lang === "hi" ? "en" : "hi";
+      const next = btn.dataset.setLang === "hi" ? "hi" : "en";
+      if (next === root.lang) return;
       try {
         localStorage.setItem(STORAGE_KEY, next);
       } catch (error) {

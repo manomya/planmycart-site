@@ -130,27 +130,45 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
 .nav__links a.nav__cta { display: none; }
 .nav__toggle { display: none; }
 
-/* Language toggle: always inside the pill, so it is reachable at every width. */
+/* Language toggle: a two-part switch, always inside the pill. */
 .lang {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   flex: none;
-  min-height: 40px;
-  padding: 0 15px;
-  border: 1px solid var(--line-strong);
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--cream-2);
-  color: var(--ink);
+}
+.lang__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
   font-family: inherit;
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1;
+  letter-spacing: .03em;
   cursor: pointer;
-  transition: background .2s var(--ease), border-color .2s var(--ease), transform .16s var(--ease-out);
+  transition: background .2s var(--ease), color .2s var(--ease), box-shadow .2s var(--ease), transform .16s var(--ease-out);
 }
-.lang:hover { background: #fff; border-color: var(--ink); }
-.lang:active { transform: scale(.96); }
+.lang__btn:hover { color: var(--ink); background: rgba(255, 255, 255, .72); }
+.lang__btn.is-on {
+  background: var(--green);
+  color: var(--cream);
+  box-shadow: 0 2px 7px -3px rgba(24, 33, 28, .55);
+}
+.lang__btn.is-on:hover { background: var(--green-deep); color: var(--cream); }
+.lang__btn:active { transform: scale(.96); }
+/* Devanagari sits optically smaller than Latin at the same size. */
+.lang__btn[lang="hi"] { font-size: 14.5px; letter-spacing: 0; }
 
 .btn {
   display: inline-flex;
@@ -814,6 +832,7 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
   .brand__logo { height: 36px; }
   /* Language sits left of the menu button, so the hamburger stays at the edge. */
   .lang { order: 2; min-height: 44px; }
+  .lang__btn { min-height: 36px; }
   .nav__toggle {
     order: 3;
     display: inline-flex;
