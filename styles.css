@@ -130,8 +130,9 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
 .nav__links a.nav__cta { display: none; }
 .nav__toggle { display: none; }
 
-/* Language toggle: a two-part switch, always inside the pill. */
+/* Language toggle: a two-way switch whose green thumb slides to the active side. */
 .lang {
+  position: relative;
   display: inline-flex;
   align-items: center;
   flex: none;
@@ -141,34 +142,48 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
   border-radius: 999px;
   background: var(--cream-2);
 }
+.lang__thumb {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  width: 0;
+  border-radius: 999px;
+  background: var(--green);
+  box-shadow: 0 2px 7px -3px rgba(24, 33, 28, .55);
+  pointer-events: none;
+  transition: transform .28s var(--ease-out), width .28s var(--ease-out);
+}
 .lang__btn {
+  position: relative;
+  z-index: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 32px;
-  padding: 0 13px;
+  padding: 0 14px;
   border: 0;
   border-radius: 999px;
   background: transparent;
   color: var(--muted);
-  font-family: inherit;
+  /* Pinned so the switch keeps its width when the page font changes. */
+  font-family: Archivo, "Noto Sans Devanagari", sans-serif;
   font-size: 14px;
   font-weight: 600;
   line-height: 1;
   letter-spacing: .03em;
   cursor: pointer;
-  transition: background .2s var(--ease), color .2s var(--ease), box-shadow .2s var(--ease), transform .16s var(--ease-out);
+  transition: color .2s var(--ease), transform .16s var(--ease-out);
 }
-.lang__btn:hover { color: var(--ink); background: rgba(255, 255, 255, .72); }
-.lang__btn.is-on {
-  background: var(--green);
-  color: var(--cream);
-  box-shadow: 0 2px 7px -3px rgba(24, 33, 28, .55);
-}
-.lang__btn.is-on:hover { background: var(--green-deep); color: var(--cream); }
+.lang__btn:hover { color: var(--ink); }
+.lang__btn.is-on { color: var(--cream); }
+.lang__btn.is-on:hover { color: var(--cream); }
 .lang__btn:active { transform: scale(.96); }
 /* Devanagari sits optically smaller than Latin at the same size. */
 .lang__btn[lang="hi"] { font-size: 14.5px; letter-spacing: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .lang__thumb { transition: none; }
+}
 
 .btn {
   display: inline-flex;
@@ -914,6 +929,9 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
   .brand__logo { height: 46px; }
   .nav__toggle { width: 46px; height: 46px; }
   .lang { min-height: 46px; }
+  /* Smaller labels keep the whole bar on one line on a narrow phone. */
+  .lang__btn { min-height: 34px; padding: 0 10px; font-size: 13px; }
+  .lang__btn[lang="hi"] { font-size: 13.5px; }
   .nav__links {
     inset: calc(104px + env(safe-area-inset-top, 0px)) 12px auto 12px;
     max-height: calc(100svh - 118px - env(safe-area-inset-top, 0px));

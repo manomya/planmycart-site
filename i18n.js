@@ -317,6 +317,19 @@
     return null;
   };
 
+  // The green thumb sits behind whichever side is active.
+  const placeThumb = () => {
+    switches.forEach((group) => {
+      const active = group.querySelector(".lang__btn.is-on");
+      const thumb = group.querySelector(".lang__thumb");
+      if (!active || !thumb) return;
+      const box = group.getBoundingClientRect();
+      const side = active.getBoundingClientRect();
+      thumb.style.width = `${side.width}px`;
+      thumb.style.transform = `translateX(${side.left - box.left - group.clientLeft}px)`;
+    });
+  };
+
   const paintButtons = () => {
     const hindi = root.lang === "hi";
     switches.forEach((group) => group.setAttribute("aria-label", hindi ? "भाषा" : "Language"));
@@ -325,6 +338,9 @@
       btn.classList.toggle("is-on", on);
       btn.setAttribute("aria-pressed", String(on));
     });
+    placeThumb();
+    // A new font can change the label widths a frame later.
+    requestAnimationFrame(() => requestAnimationFrame(placeThumb));
   };
 
   const apply = (lang) => {
@@ -374,4 +390,11 @@
     /* No storage available; stay in English. */
   }
   apply(saved);
+
+  // Label widths change after the web font loads, and on resize.
+  if (document.fonts) {
+    if (document.fonts.ready) document.fonts.ready.then(placeThumb).catch(() => {});
+    if (document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", placeThumb);
+  }
+  window.addEventListener("resize", placeThumb, { passive: true });
 })();
