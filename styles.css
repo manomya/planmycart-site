@@ -130,6 +130,28 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
 .nav__links a.nav__cta { display: none; }
 .nav__toggle { display: none; }
 
+/* Language toggle: always inside the pill, so it is reachable at every width. */
+.lang {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  min-height: 40px;
+  padding: 0 15px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--cream-2);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s var(--ease), border-color .2s var(--ease), transform .16s var(--ease-out);
+}
+.lang:hover { background: #fff; border-color: var(--ink); }
+.lang:active { transform: scale(.96); }
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -788,8 +810,12 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
 @media (max-width: 1024px) {
   .nav { padding: calc(10px + env(safe-area-inset-top, 0px)) 12px 10px; }
   .nav__pill { min-height: 64px; padding: 0 8px 0 20px; border-radius: 16px; gap: 12px; }
+  .brand { order: 1; }
   .brand__logo { height: 36px; }
+  /* Language sits left of the menu button, so the hamburger stays at the edge. */
+  .lang { order: 2; min-height: 44px; }
   .nav__toggle {
+    order: 3;
     display: inline-flex;
     transition: transform .16s var(--ease-out);
     flex-direction: column;
@@ -868,6 +894,7 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
   .nav__pill { min-height: 84px; padding-left: 18px; }
   .brand__logo { height: 46px; }
   .nav__toggle { width: 46px; height: 46px; }
+  .lang { min-height: 46px; }
   .nav__links {
     inset: calc(104px + env(safe-area-inset-top, 0px)) 12px auto 12px;
     max-height: calc(100svh - 118px - env(safe-area-inset-top, 0px));
@@ -965,6 +992,26 @@ button, [role="button"], .btn, .door, .nav__links a, .footer__col a, .footer__to
   .footer__word { font-size: 17vw; letter-spacing: -.02em; margin-bottom: 20px; }
   .footer__legal { flex-direction: column; align-items: flex-start; gap: 12px; }
   .footer__top-link { min-height: 44px; }
+}
+
+/* ---------- Hindi ---------- */
+/* Anton has no Devanagari glyphs, so headings switch to a Devanagari face
+   with its own weight and a taller line box. */
+html[lang="hi"] body {
+  font-family: "Noto Sans Devanagari", Archivo, "Helvetica Neue", Arial, sans-serif;
+}
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3,
+html[lang="hi"] .door h2,
+html[lang="hi"] .section__head h2,
+html[lang="hi"] .footer__close h2,
+html[lang="hi"] .doc h1 {
+  font-family: "Noto Sans Devanagari", Archivo, sans-serif;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1.16;
 }
 
 /* ---------- small phones ---------- */

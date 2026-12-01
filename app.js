@@ -8,11 +8,14 @@ const toggle = document.querySelector('.nav__toggle');
 const links = document.querySelector('.nav__links');
 const nav = document.querySelector('.nav');
 
+// The menu button speaks the language the page is showing.
+const menuLabel = (en, hi) => (document.documentElement.lang === 'hi' ? hi : en);
+
 const closeMenu = () => {
   if (!toggle || !links) return;
   links.classList.remove('is-open');
   toggle.setAttribute('aria-expanded', 'false');
-  toggle.setAttribute('aria-label', 'Open menu');
+  toggle.setAttribute('aria-label', menuLabel('Open menu', 'मेन्यू खोलें'));
 };
 
 if (toggle && links) {
@@ -24,7 +27,7 @@ if (toggle && links) {
     }
     links.classList.add('is-open');
     toggle.setAttribute('aria-expanded', 'true');
-    toggle.setAttribute('aria-label', 'Close menu');
+    toggle.setAttribute('aria-label', menuLabel('Close menu', 'मेन्यू बंद करें'));
   });
 
   links.querySelectorAll('a').forEach((link) => {

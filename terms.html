@@ -8,7 +8,7 @@
 <title>Terms: PlanMyCart</title>
 <meta name="description" content="The basic terms for customers and shops using PlanMyCart.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
   .doc { padding: 150px 0 96px; }
@@ -16,13 +16,17 @@
   .doc h2 { font-size: 22px; font-weight: 600; margin: 36px 0 8px; }
   .doc p { max-width: 68ch; margin-bottom: 12px; color: #333C36; }
   .doc a { color: var(--green); }
-  .doc__back { display: inline-block; margin-bottom: 28px; font-size: 15px; }
+  .doc__bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+  .doc__back { display: inline-block; font-size: 15px; }
 </style>
 </head>
 <body>
 <main class="doc">
   <div class="wrap">
-    <a class="doc__back" href="index.html">← Back to PlanMyCart</a>
+    <div class="doc__bar">
+      <a class="doc__back" href="index.html">← Back to PlanMyCart</a>
+      <button class="lang" type="button" aria-label="Switch to Hindi">हिंदी</button>
+    </div>
     <h1>Terms</h1>
     <p>These are the basic terms for using PlanMyCart today. This is a short summary, and a lawyer should review it before launch.</p>
 
@@ -48,5 +52,6 @@
     <p>Write to <a href="mailto:hello@planmycart.com">hello@planmycart.com</a>.</p>
   </div>
 </main>
+<script src="i18n.js"></script>
 </body>
 </html>
