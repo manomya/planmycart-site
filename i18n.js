@@ -69,8 +69,8 @@
     "One request.": "एक रिक्वेस्ट।",
     "Every shop": "हर दुकान",
     "nearby.": "आसपास।",
-    "Tell us what you need, add a photo (optional), and get price and availability from nearby shops. Then choose the best option for you.":
-      "जो चाहिए वह बताएँ, चाहें तो फोटो जोड़ें, और आसपास की दुकानों से कीमत और उपलब्धता जानें। फिर अपने लिए सबसे अच्छा विकल्प चुनें।",
+    "Tell us what you need, add a photo (optional), and nearby shops message you on WhatsApp with their price and availability. Then choose the best option for you.":
+      "जो चाहिए वह बताएँ, चाहें तो फोटो जोड़ें, और आसपास की दुकानें आपको व्हाट्सएप पर कीमत और उपलब्धता भेजेंगी। फिर अपने लिए सबसे अच्छा विकल्प चुनें।",
     "See how a request works": "देखें रिक्वेस्ट कैसे चलती है",
     "See how it works": "देखें यह कैसे काम करता है",
     "Four steps, and no calling five shops to ask who has it.":
@@ -98,9 +98,9 @@
     "If the item is not listed": "अगर सामान लिस्ट में नहीं है",
     "Send a photo of the packet or the model. The shop replies with the exact item or the closest one it has.":
       "पैकेट या मॉडल की फोटो भेजें। दुकान वही सामान या उसके सबसे करीब वाला सामान बताकर जवाब देती है।",
-    "All answers in one place": "सारे जवाब एक जगह",
-    "Compare every answer, reply to one shop, and keep the rest as backup.":
-      "हर जवाब की तुलना करें, एक दुकान को जवाब दें, और बाकी को बैकअप रखें।",
+    "Replies on WhatsApp": "जवाब व्हाट्सएप पर",
+    "Each shop that has the item messages you its price and terms. Reply to one shop and keep the rest as backup.":
+      "जिस दुकान के पास सामान है वह आपको अपनी कीमत और शर्तें भेजती है। एक दुकान को जवाब दें और बाकी को बैकअप रखें।",
     "Why this is easier than calling shops": "दुकानों को फोन करने से यह क्यों आसान है",
     "Four reasons, from the customer's side.": "चार वजहें, ग्राहक की तरफ से।",
     "One request, not five calls": "एक रिक्वेस्ट, पाँच फोन नहीं",
@@ -110,8 +110,8 @@
     "The price comes from the shop's own stock, with how many it has and its terms.":
       "कीमत दुकान के अपने स्टॉक से आती है, साथ में कितने पीस हैं और उसकी शर्तें।",
     "You choose": "चुनना आपका",
-    "All answers are in one place. Reply to the shop you want. The others stay as backup.":
-      "सारे जवाब एक जगह हैं। जिस दुकान से लेना है उसे जवाब दें। बाकी बैकअप रहती हैं।",
+    "Reply to the shop you want on WhatsApp. The others stay as backup.":
+      "जिस दुकान से लेना है उसे व्हाट्सएप पर जवाब दें। बाकी बैकअप रहती हैं।",
     "You deal with the shop": "लेन-देन दुकान से",
     "You agree on pickup or delivery with the shop and pay the shop directly. No payment app and no delivery company in between.":
       "पिकअप या डिलीवरी आप दुकान के साथ तय करते हैं और दुकान को सीधे पैसे देते हैं। बीच में कोई पेमेंट ऐप या डिलीवरी कंपनी नहीं।",
@@ -125,14 +125,14 @@
     "Pay the shop directly, at the counter or when you get the item. The app does not take payments.":
       "दुकान को सीधे दें, काउंटर पर या सामान मिलने पर। ऐप पैसे नहीं लेता।",
     "What if I do not know the exact brand?": "अगर सही ब्रांड न पता हो तो?",
-    "Describe the item and add a photo of the packet or the model. Shops reply with the exact match or the closest one they have.":
-      "सामान बताएँ और पैकेट या मॉडल की फोटो जोड़ें। दुकान वही सामान या उसके सबसे करीब वाला बताकर जवाब देती है।",
+    "Describe the item and add a photo of the packet or the model. The shop that has it replies on WhatsApp with the exact match or the closest one.":
+      "सामान बताएँ और पैकेट या मॉडल की फोटो जोड़ें। जिस दुकान के पास वह है, वह व्हाट्सएप पर सही सामान या उसके सबसे करीब वाला बताती है।",
     "How far does a request travel?": "रिक्वेस्ट कितनी दूर तक जाती है?",
     "You choose 1, 3, 5, 10 or 20 km. The default is 5 km. Each shop's distance is shown on the request.":
       "आप 1, 3, 5, 10 या 20 किमी चुनते हैं। डिफ़ॉल्ट 5 किमी है। रिक्वेस्ट पर हर दुकान की दूरी दिखती है।",
     "Can I look at a shop without asking?": "क्या बिना पूछे दुकान देख सकते हैं?",
-    "Yes. Shop pages show the catalogue, prices, stock, rating and delivery time. If the item is listed, you can buy it directly.":
-      "हाँ। दुकान के पेज पर कैटलॉग, कीमत, स्टॉक, रेटिंग और डिलीवरी का समय दिखता है। अगर सामान लिस्ट में है, तो आप सीधे खरीद सकते हैं।",
+    "Yes. Shop pages show the catalogue, prices, stock, rating and delivery time. If the item is listed, message the shop on WhatsApp about it.":
+      "हाँ। दुकान के पेज पर कैटलॉग, कीमत, स्टॉक, रेटिंग और डिलीवरी का समय दिखता है। अगर सामान लिस्ट में है, तो दुकान को व्हाट्सएप पर मैसेज करें।",
     "What happens after I pick a shop?": "दुकान चुनने के बाद क्या होता है?",
     "You and the shop finish the order together, in the app or on WhatsApp, including the address and the time.":
       "आप और दुकान मिलकर ऑर्डर पूरा करते हैं, ऐप में या व्हाट्सएप पर, पते और समय के साथ।",
@@ -280,8 +280,8 @@
   const DESCRIPTIONS = {
     "PlanMyCart is one app with two sides. Customers post one request and shops within 5 km reply with a price. Choose your side.":
       "PlanMyCart एक ऐप है जिसके दो पक्ष हैं। ग्राहक एक रिक्वेस्ट पोस्ट करते हैं और 5 किमी के भीतर की दुकानें कीमत भेजती हैं। अपना पक्ष चुनें।",
-    "Write what you need once and choose how far to ask, up to 20 km. Shops nearby reply with a price. You pick one and pay the shop.":
-      "जो चाहिए वह एक बार लिखें और तय करें कि 20 किमी तक कितनी दूर पूछना है। आसपास की दुकानें कीमत भेजती हैं। आप एक चुनें और दुकान को सीधे पैसे दें।",
+    "Write what you need once and choose how far to ask, up to 20 km. Shops nearby message you on WhatsApp with a price. You pick one and pay the shop.":
+      "जो चाहिए वह एक बार लिखें और तय करें कि 20 किमी तक कितनी दूर पूछना है। आसपास की दुकानें व्हाट्सएप पर कीमत भेजती हैं। आप एक चुनें और दुकान को सीधे पैसे दें।",
     "See requests from customers near your shop, send a price from your own stock, and keep the sale, the payment and the delivery terms.":
       "अपनी दुकान के आसपास के ग्राहकों की रिक्वेस्ट देखें, अपने स्टॉक से कीमत भेजें, और बिक्री, भुगतान और डिलीवरी की शर्तें अपने पास रखें।",
     "What PlanMyCart collects from customers and shops, and what it does with it.":
