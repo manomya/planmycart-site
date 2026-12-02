@@ -144,8 +144,8 @@
     "Your shop.": "आपकी दुकान।",
     "Five kilometres.": "पाँच किलोमीटर।",
     "Every customer.": "हर ग्राहक।",
-    "When a customer asks for something, every shop nearby sees it at the same time. You send a price from your own stock. The customer picks one shop, and the two of you agree on pickup or delivery directly.":
-      "जब कोई ग्राहक कुछ माँगता है, तो आसपास की हर दुकान को वह एक साथ दिखता है। आप अपने स्टॉक से कीमत भेजते हैं। ग्राहक एक दुकान चुनता है, और आप दोनों पिकअप या डिलीवरी सीधे तय करते हैं।",
+    "When a customer asks for something, every shop nearby sees it at the same time. You send a price from your own stock. The customer picks one shop and messages you on WhatsApp, so you agree on pickup or delivery there.":
+      "जब कोई ग्राहक कुछ माँगता है, तो आसपास की हर दुकान को वह एक साथ दिखता है। आप अपने स्टॉक से कीमत भेजते हैं। ग्राहक एक दुकान चुनता है और आपको व्हाट्सएप पर मैसेज करता है, फिर पिकअप या डिलीवरी वहीं तय होती है।",
     "Search distance": "खोज की दूरी",
     "Price sent": "कीमत भेजी",
     "Right away": "तुरंत",
@@ -163,8 +163,8 @@
     "The exact brand or a close match, how many you have, pickup or delivery, and any warranty.":
       "वही ब्रांड या उससे मिलता-जुलता सामान, कितने पीस हैं, पिकअप या डिलीवरी, और वारंटी अगर है।",
     "The customer picks you": "ग्राहक आपको चुनता है",
-    "Answers reach the customer right away. If they share a number, you finish pickup or delivery in the app or on WhatsApp.":
-      "जवाब ग्राहक तक तुरंत पहुँचता है। अगर वह नंबर देता है, तो पिकअप या डिलीवरी ऐप में या व्हाट्सएप पर पूरी करें।",
+    "Your price reaches the customer right away. Their number is on the request, so agree on pickup or delivery with them on WhatsApp.":
+      "आपकी कीमत ग्राहक तक तुरंत पहुँचती है। ग्राहक का नंबर रिक्वेस्ट पर लिखा होता है, इसलिए पिकअप या डिलीवरी उससे व्हाट्सएप पर तय करें।",
     "Distance": "दूरी",
     "1 · 3 · 5 · 10 · 20 km": "1 · 3 · 5 · 10 · 20 किमी",
     "The customer decides how far the request goes.":
@@ -182,8 +182,8 @@
     "Pickup, your own delivery and any warranty go on the price, so you only promise what you can do.":
       "पिकअप, अपनी डिलीवरी और वारंटी कीमत के साथ जाती है, ताकि आप वही वादा करें जो आप कर सकते हैं।",
     "Finish the order yourself": "ऑर्डर खुद पूरा करें",
-    "When the customer accepts, you get their number and can agree on the address and the time in the app or on WhatsApp.":
-      "ग्राहक हाँ कहता है, तो आपको उसका नंबर मिलता है और आप पता और समय ऐप में या व्हाट्सएप पर तय कर सकते हैं।",
+    "The customer's number is on the request. Message them on WhatsApp and agree on the address and the time.":
+      "ग्राहक का नंबर रिक्वेस्ट पर होता है। उसे व्हाट्सएप पर मैसेज करें और पता और समय तय करें।",
     "Requests": "रिक्वेस्ट",
     "Each price shows": "हर कीमत में दिखता है",
     "Price, stock, terms": "कीमत, स्टॉक, शर्तें",
