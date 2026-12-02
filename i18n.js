@@ -69,8 +69,9 @@
     "One request.": "एक रिक्वेस्ट।",
     "Every shop": "हर दुकान",
     "nearby.": "आसपास।",
-    "Write what you need once. Add a photo if you have one. Choose how far to ask, and shops that have it message you on WhatsApp with a price.":
-      "जो चाहिए वह एक बार लिखें। फोटो हो तो जोड़ें। तय करें कि कितनी दूर तक पूछना है, और जिन दुकानों में वह सामान है वे आपको व्हाट्सएप पर कीमत भेजती हैं।",
+    "Tell us what you need, add a photo (optional), and get price and availability from nearby shops. Then choose the best option for you.":
+      "जो चाहिए वह बताएँ, चाहें तो फोटो जोड़ें, और आसपास की दुकानों से कीमत और उपलब्धता जानें। फिर अपने लिए सबसे अच्छा विकल्प चुनें।",
+    "See how a request works": "देखें रिक्वेस्ट कैसे चलती है",
     "See how it works": "देखें यह कैसे काम करता है",
     "Four steps, and no calling five shops to ask who has it.":
       "चार कदम, और पाँच दुकानों को फोन करके पूछने की ज़रूरत नहीं कि किसके पास है।",
