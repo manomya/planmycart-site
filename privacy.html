@@ -2,54 +2,152 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFF9EC">
 <meta name="color-scheme" content="light">
-<title>Privacy: PlanMyCart</title>
-<meta name="description" content="What PlanMyCart collects from customers and shops, and what it does with it.">
+<title>Privacy Policy: PlanMyCart</title>
+<meta name="description" content="How the PlanMyCart apps collect, use, share and delete customer and shop data.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
-  .doc { padding: 150px 0 96px; }
-  .doc h1 { font-family: Anton, Impact, sans-serif; text-transform: uppercase; font-size: clamp(40px, 6vw, 76px); line-height: .95; margin-bottom: 20px; }
-  .doc h2 { font-size: 22px; font-weight: 600; margin: 36px 0 8px; }
-  .doc p { max-width: 68ch; margin-bottom: 12px; color: #333C36; }
+  .doc { padding: 120px 0 96px; }
+  .doc h1 { font-family: Anton, Impact, sans-serif; text-transform: uppercase; font-size: clamp(36px, 6vw, 68px); line-height: .95; margin-bottom: 12px; }
+  .doc h2 { font-size: 21px; font-weight: 600; margin: 34px 0 8px; }
+  .doc h3 { font-size: 17px; font-weight: 600; margin: 20px 0 6px; }
+  .doc p, .doc li { max-width: 70ch; color: #333C36; }
+  .doc p { margin-bottom: 12px; }
+  .doc ul { margin: 0 0 14px 20px; }
+  .doc li { margin-bottom: 6px; }
   .doc a { color: var(--green); }
-  .doc__bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
-  .doc__back { display: inline-block; font-size: 15px; }
+  .doc__back { display: inline-block; font-size: 15px; margin-bottom: 26px; }
+  .doc__meta { font-size: 15px; color: #5B665F; margin-bottom: 26px; }
+  .doc table { width: 100%; max-width: 760px; border-collapse: collapse; margin: 8px 0 18px; font-size: 15px; }
+  .doc th, .doc td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #E3DED0; vertical-align: top; }
+  .doc th { font-weight: 600; }
 </style>
 </head>
 <body>
 <main class="doc">
   <div class="wrap">
-    <div class="doc__bar">
-      <a class="doc__back" href="index.html">← Back to PlanMyCart</a>
-      <div class="lang" role="group" aria-label="Language">
-        <span class="lang__thumb" aria-hidden="true"></span>
-        <button class="lang__btn is-on" type="button" data-set-lang="en" aria-pressed="true">English</button>
-        <button class="lang__btn" type="button" data-set-lang="hi" lang="hi" aria-pressed="false">हिंदी</button>
-      </div>
-    </div>
-    <h1>Privacy</h1>
-    <p>This page explains what PlanMyCart does with your data. It is a short summary, not a legal policy that a lawyer has reviewed.</p>
+    <a class="doc__back" href="/">← PlanMyCart home</a>
 
-    <h2>What a customer shares</h2>
-    <p>Your phone number (for the one-time code), a display name, your location, and the text and photo of each request. Shops in the distance you chose see the request, the distance and the item. They see your name only after you accept their price.</p>
+    <h1>Privacy Policy</h1>
+    <p class="doc__meta">Last updated: 13 December 2026 · Applies from: 13 December 2026</p>
 
-    <h2>What a shop shares</h2>
-    <p>The shop name, owner name, phone number, business address, categories, catalogue and the prices it sends. A customer sees the prices and ratings they received.</p>
+    <p>This policy explains how PlanMyCart collects, uses, shares and deletes personal data. It covers
+      two mobile apps that run on Android:</p>
+    <ul>
+      <li><strong>Plan My Cart Customer</strong> (package <code>com.planmycart.customer</code>) — for people who send shopping requests.</li>
+      <li><strong>Plan My Cart Merchant</strong> (package <code>com.planmycart.merchant</code>) — for shops that answer those requests.</li>
+    </ul>
+    <p>Together these are "the apps". The service is run by PlanMyCart, Jaipur, Rajasthan, India.
+      You can write to us at <a href="mailto:hello@planmycart.com">hello@planmycart.com</a>.</p>
 
-    <h2>How long it stays</h2>
-    <p>Requests stop taking prices when they expire. Location, request photos and price records are kept only as long as PlanMyCart needs them to run and to sort out a dispute.</p>
+    <h2>1. Data we collect</h2>
 
-    <h2>Who else sees it</h2>
-    <p>Photos are stored on Cloudflare R2. The server runs on one hosted machine. Price messages can go through WhatsApp. We do not sell data.</p>
+    <h3>From customers</h3>
+    <table>
+      <tr><th>Data</th><th>Why we need it</th></tr>
+      <tr><td>Phone number</td><td>To send a one-time code and sign you in. It is the only login method.</td></tr>
+      <tr><td>Display name</td><td>So a shop knows who it is quoting to after you accept a price.</td></tr>
+      <tr><td>Delivery address and location</td><td>To find shops near you and to show your distance to a shop.</td></tr>
+      <tr><td>Request text and photos</td><td>To show the shop what you want to buy.</td></tr>
+      <tr><td>Prices you accept, orders and order status</td><td>To keep your order history and settle a dispute.</td></tr>
+      <tr><td>Ratings and reviews you write</td><td>To show other users how a shop performs.</td></tr>
+    </table>
 
-    <h2>Your choice</h2>
-    <p>To ask what we hold about you, or to have your account removed, write to <a href="mailto:hello@planmycart.com">hello@planmycart.com</a>.</p>
+    <h3>From shops</h3>
+    <table>
+      <tr><th>Data</th><th>Why we need it</th></tr>
+      <tr><td>Shop name, owner name, phone number, business address</td><td>To create the account and let customers contact the shop.</td></tr>
+      <tr><td>Login ID and password</td><td>To sign the shop in. The password is stored only as a one-way hash.</td></tr>
+      <tr><td>Categories, catalogue, prices and distance setting</td><td>To match the shop with nearby requests.</td></tr>
+      <tr><td>Shop location</td><td>To measure distance to a customer.</td></tr>
+    </table>
+
+    <h3>From both apps</h3>
+    <ul>
+      <li>Device type, operating system version, app version and crash logs. We use these to fix faults.</li>
+      <li>Server logs that record the time of a request and the IP address that made it. We use these for security.</li>
+      <li>Notification permission state, so we can tell you when a request or a price arrives.</li>
+    </ul>
+    <p>We do not collect payment card data. We do not access your contacts, calendar, SMS inbox or call log.
+      We do not read other photos on your phone; you choose each photo you attach.</p>
+
+    <h2>2. How we collect it</h2>
+    <p>You type most of it. The apps read your location only after you allow location permission.
+      We also get data from your phone when it talks to our server, for example the app version and the time of a request.</p>
+
+    <h2>3. Why we use it</h2>
+    <ul>
+      <li>To create and protect your account.</li>
+      <li>To pass a customer request to nearby shops, and a shop price back to the customer.</li>
+      <li>To send notifications and one-time codes.</li>
+      <li>To keep order records, handle complaints and stop fraud or abuse.</li>
+      <li>To fix crashes and improve the service.</li>
+      <li>To meet legal duties that apply to us.</li>
+    </ul>
+    <p>We do not sell your data. We do not use your data for advertising, and the apps show no third-party ads.</p>
+
+    <h2>4. Who we share it with</h2>
+    <table>
+      <tr><th>Who</th><th>What they receive</th><th>Why</th></tr>
+      <tr><td>Other app users</td><td>Customers see shop name, address, prices and ratings. Shops see the request text, photo, your distance, and your name only after you accept their price. Shops see your phone number only when you choose to call them.</td><td>To complete the order</td></tr>
+      <tr><td>Cloudflare R2</td><td>Request photos and shop images</td><td>File storage</td></tr>
+      <tr><td>Our hosting provider</td><td>The database and server logs</td><td>To run the service</td></tr>
+      <tr><td>SMS gateway (Fast2SMS)</td><td>Your phone number and the one-time code</td><td>To deliver the login code</td></tr>
+      <tr><td>WhatsApp (Meta)</td><td>The message content and phone number, when a message is sent through WhatsApp</td><td>To send a price or order message</td></tr>
+      <tr><td>Map and address lookup services</td><td>Map coordinates or an address you enter</td><td>To show maps and find an address</td></tr>
+      <tr><td>Law enforcement or a court</td><td>Only what a valid legal order requires</td><td>To meet the law</td></tr>
+    </table>
+    <p>Some of these providers store data outside India. Where that happens, we rely on the provider's standard
+      data protection terms.</p>
+
+    <h2>5. How long we keep it</h2>
+    <ul>
+      <li>Account data: while your account is open.</li>
+      <li>Requests: until the request expires and the order is closed, then up to 12 months for disputes.</li>
+      <li>Photos: up to 12 months after the order closes.</li>
+      <li>Server and crash logs: up to 90 days.</li>
+      <li>Records we must keep by law: for the period the law sets.</li>
+    </ul>
+    <p>When you delete your account we remove your personal data, except records we must keep by law
+      or need for an open dispute.</p>
+
+    <h2>6. How we protect it</h2>
+    <p>Data travels over HTTPS. Passwords are stored as one-way hashes. Access to the server and the database
+      is limited to the people who run the service. No system is fully safe, so please keep your phone and your
+      password private, and tell us at once if you think someone else has your account.</p>
+
+    <h2>7. Your choices and rights</h2>
+    <ul>
+      <li><strong>See your data.</strong> Write to us and we will send you a copy of what we hold.</li>
+      <li><strong>Correct your data.</strong> Change your name, address or shop details in the app.</li>
+      <li><strong>Delete your account.</strong> Write to
+        <a href="mailto:hello@planmycart.com?subject=Delete%20my%20account">hello@planmycart.com</a> from your
+        registered phone number. We complete the deletion within 30 days and confirm by email or SMS.</li>
+      <li><strong>Turn off location.</strong> Change the permission in Android settings. Without location we cannot
+        match you with shops by distance, but the rest of the app still works.</li>
+      <li><strong>Turn off notifications.</strong> Change the permission in Android settings.</li>
+    </ul>
+    <p>This email address is the account deletion request channel for both apps. You do not need to install
+      an app or sign in to use it. Send the subject "Delete my account" and the phone number you used.</p>
+
+    <h2>8. Children</h2>
+    <p>The apps are for people aged 18 and over. We do not knowingly collect data from a child.
+      If you think a child gave us data, write to us and we will delete it.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>When we change this policy we update the date at the top of this page. If the change is important,
+      we also show a notice in the app.</p>
+
+    <h2>10. Contact</h2>
+    <p>PlanMyCart<br>
+      Jaipur, Rajasthan, India<br>
+      Email: <a href="mailto:hello@planmycart.com">hello@planmycart.com</a></p>
+    <p>If you are not happy with our answer, you can complain to the Data Protection Board of India.</p>
   </div>
 </main>
-<script src="i18n.js"></script>
 </body>
 </html>
